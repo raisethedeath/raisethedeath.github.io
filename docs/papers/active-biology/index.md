@@ -1,0 +1,16 @@
+# 细菌与生物物理（14 篇）
+
+- [Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations](<Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations.md>)
+- [Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations_SM](<Active-flow-driven DNA remodelling generates millimetre-scale mechanical oscillations_SM.md>)
+- [Bacterial Diffusion的进一步深层解析](<Bacterial Diffusion的进一步深层解析.md>)
+- [Bacterial hopping and trapping in porous media](<Bacterial hopping and trapping in porous media.md>)
+- [Bacterial strategies for chemotaxis response](<Bacterial strategies for chemotaxis response.md>)
+- [Coarse-graining bacterial diffusion in disordered media to surface states](<Coarse-graining bacterial diffusion in disordered media to surface states.md>)
+- [Coarse-graining bacterial diffusion in disordered media to surface states_v_2](<Coarse-graining bacterial diffusion in disordered media to surface states_v_2.md>)
+- [Confinement and activity regulate bacterial motion in porous media](<Confinement and activity regulate bacterial motion in porous media.md>)
+- [Curvature induces active velocity waves in rotating spherical tissues](<Curvature induces active velocity waves in rotating spherical tissues.md>)
+- [Extrinsic Noise or Intrinsic Coupling Dissecting Correlated Fluctuations in Gene Transcription](<Extrinsic Noise or Intrinsic Coupling Dissecting Correlated Fluctuations in Gene Transcription.md>)
+- [Microscopic Theory for the Diffusion of an Active Particle in a Crowded Environment](<Microscopic Theory for the Diffusion of an Active Particle in a Crowded Environment.md>)
+- [Nonequilibrium Thermodynamics of Biochemical Networks Energetics of Cellular Functions](<Nonequilibrium Thermodynamics of Biochemical Networks Energetics of Cellular Functions.md>)
+- [Observation of a backward sliding motion for rollers on surfaces in viscoelastic fluid](<Observation of a backward sliding motion for rollers on surfaces in viscoelastic fluid.md>)
+- [The fluid dynamics of collective vortex structures of plant-animal worms](<The fluid dynamics of collective vortex structures of plant-animal worms.md>)

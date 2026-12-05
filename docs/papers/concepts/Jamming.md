@@ -1,0 +1,3 @@
+- [Jamming as a topological satisfiability transition with contact number hyperuniformity and criticality](<../glass-jamming/Jamming as a topological satisfiability transition with contact number hyperuniformity and criticality.md>)
+- [The geometry of jamming algorithms in the random Lorentz gas](<../glass-jamming/The geometry of jamming algorithms in the random Lorentz gas.md>)
+- 

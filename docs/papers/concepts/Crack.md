@@ -1,0 +1,5 @@
+- [Falling through the Cracks Energy Storage along Segmented Brittle Crack Fronts](<../fracture-elasticity/Falling through the Cracks Energy Storage along Segmented Brittle Crack Fronts.md>)
+- [Phase-field study of the effective fracture energy increase during dynamic crack propagation in disordered heterogeneous materials](<../fracture-elasticity/Phase-field study of the effective fracture energy increase during dynamic crack propagation in disordered heterogeneous materials.md>)
+- [How Material Heterogeneity Creates Rough Fractures](<../fracture-elasticity/How Material Heterogeneity Creates Rough Fractures.md>)
+- [Complexity of crack front geometry enhances toughness of brittle solids](<../fracture-elasticity/Complexity of crack front geometry enhances toughness of brittle solids.md>)
+- 

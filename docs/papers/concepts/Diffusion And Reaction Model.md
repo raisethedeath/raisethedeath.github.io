@@ -1,0 +1,3 @@
+- [Spatial patterns in ant colonies](<../ants/Spatial patterns in ant colonies.md>)
+- 
+- 

@@ -1,0 +1,1 @@
+- [Controlled propagation of soliton bullets in an engineered strain field](<../fracture-elasticity/Controlled propagation of soliton bullets in an engineered strain field.md>)

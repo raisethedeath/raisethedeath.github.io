@@ -1,0 +1,3 @@
+- [The revised elastic field of an edge dislocation](<../fracture-elasticity/The revised elastic field of an edge dislocation.md>)
+- [A further modification of the elastic field of an edge dislocation](<../fracture-elasticity/A further modification of the elastic field of an edge dislocation.md>)
+- 

@@ -1,0 +1,85 @@
+site_name: raisethedeath's Paper Notes
+site_description: 物理、软物质、活性物质与统计物理文献笔记
+site_url: https://raisethedeath.github.io/
+repo_url: https://github.com/raisethedeath/raisethedeath.github.io
+repo_name: raisethedeath/raisethedeath.github.io
+docs_dir: docs
+site_dir: site
+use_directory_urls: false
+
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.tracking
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-sunny
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: deep purple
+      toggle:
+        icon: material/weather-night
+        name: 切换到浅色模式
+
+plugins:
+  - search:
+      lang: zh
+      separator: '[\s\u200b\-]'
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.details
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.keys
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+exclude_docs: |
+  .obsidian/**
+  Chemistry/**
+  Computer_Science/**
+  Diary/**
+  Mathematics/**
+  Poems/**
+  Research_Note/**
+  Physics/**
+  Excalidraw/**
+  about.md
+  timeline.md
+  **/*.excalidraw.md
+
+hooks:
+  - hooks/publish.py
