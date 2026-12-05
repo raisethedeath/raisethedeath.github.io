@@ -3,8 +3,10 @@
 - [[Thermodynamics And Statistical Mechanics]]
 - [[Solid State Physics]]
 - [[Quantum Mechanics]]
+- [[Adv QM]]
 - [[Soft Matter Physics]]
 - [[Quantum Field Theory]]
+- [[Some Useful Expression]]
 - 
 ## Reading Notes
 - [[Entropy, Order Parameter and Complexity]]

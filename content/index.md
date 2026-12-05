@@ -1,7 +1,7 @@
 ---
 title: Home
 ---
-# [[Diary]]
+[[Diary]]
 
 ## [[Poems]]
 
@@ -14,10 +14,20 @@ title: Home
 - [[Thermodynamics And Statistical Mechanics]]
 ## Quantum Mechanics
 - [[Quantum Mechanics]]
+- [[Adv QM]]
+- 
 ## Solid State Physics
 - [[Solid State Physics]]
 ## Soft Condensed Matter
 - [[Soft Matter Physics]]
+## QFT
+- [[Quantum Field Theory]]
+
+## Biochemistry
+- [[Biochemistry]]
+- 
+
+
 ## Mathematics
 - [[Mathematics]]
 
