@@ -10,6 +10,7 @@ use_directory_urls: false
 theme:
   name: material
   language: zh
+  font: false
   features:
     - navigation.instant
     - navigation.instant.progress
@@ -65,7 +66,7 @@ markdown_extensions:
 
 extra_javascript:
   - javascripts/mathjax.js
-  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+  - javascripts/mathjax/tex-mml-chtml.js
 
 exclude_docs: |
   .obsidian/**

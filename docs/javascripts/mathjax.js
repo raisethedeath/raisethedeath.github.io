@@ -10,8 +10,17 @@ window.MathJax = {
     ignoreHtmlClass: ".*|",
     processHtmlClass: "arithmatex",
   },
+  startup: {
+    typeset: true,
+  },
 };
 
-document$.subscribe(() => {
-  MathJax.typesetPromise();
-});
+// Re-typeset after Material's instant navigation swaps in new content.
+// The first emission happens before the MathJax bundle loads, hence the guard.
+if (window.document$) {
+  document$.subscribe(() => {
+    if (window.MathJax && typeof MathJax.typesetPromise === "function") {
+      MathJax.typesetPromise().catch(() => {});
+    }
+  });
+}
